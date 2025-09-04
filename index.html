@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head class="size-full">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount Calculator</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="flex flex-col gap-10 h-screen justify-between items-center p-12">
+    <span class="text-[60px]">
+        Discount Calculator
+    </span>
+    <span id="result" class="text-[150px] flex flex-grow items-center">
+        0
+    </span>
+    <div id="container" class="panel gap-2 w-[400px]">
+        <div class="inputField">
+            <span>Price</span>
+            <input type="number" id="price" placeholder="Original Price" value="0">
+        </div>
+        <div class="inputField">
+            <span>Discount (%)</span>
+            <input type="number" id="discount" placeholder="Discount" value="0.0">
+        </div>
+        <input type="range" id="percent" class="w-full">
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
